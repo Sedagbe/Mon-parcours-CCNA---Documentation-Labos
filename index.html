@@ -149,6 +149,7 @@
   .res-card:nth-child(3) { animation-delay: .69s; }
   .res-card:nth-child(4) { animation-delay: .76s; }
   .res-card:nth-child(5) { animation-delay: .83s; }
+  .res-card:nth-child(6) { animation-delay: .90s; }
 
   /* ── THUMBNAIL AREA ── */
   .ft { position: relative; aspect-ratio: 16/9; overflow: hidden; background: #0c0c0c; }
@@ -289,14 +290,14 @@
     </a>
     <div class="nav-center">
       <div class="search-wrap">
-        <input type="text" id="searchInput" placeholder="Rechercher — OSI, DHCP, DNS, routage…" autocomplete="off"/>
+        <input type="text" id="searchInput" placeholder="Rechercher — OSI, DHCP, DNS, routage, OSPF…" autocomplete="off"/>
         <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
         </svg>
       </div>
     </div>
     <div class="nav-right">
-      <span class="nav-pill" id="navCount">5 ressources</span>
+      <span class="nav-pill" id="navCount">6 ressources</span>
       <div class="live-dot"></div>
     </div>
   </div>
@@ -332,16 +333,16 @@
   <!-- STATS -->
   <div class="stats reveal">
     <div class="s-item"><div class="s-num">1</div><div class="s-lbl">Vidéo publiée</div></div>
-    <div class="s-item"><div class="s-num">4</div><div class="s-lbl">Labs Packet Tracer</div></div>
+    <div class="s-item"><div class="s-num">5</div><div class="s-lbl">Labs Packet Tracer</div></div>
     <div class="s-item"><div class="s-num"><small>CCNA</small></div><div class="s-lbl">Objectif certification</div></div>
-    <div class="s-item"><div class="s-num">42<small>%</small></div><div class="s-lbl">Progression estimée</div></div>
+    <div class="s-item"><div class="s-num">50<small>%</small></div><div class="s-lbl">Progression estimée</div></div>
   </div>
 
   <!-- RESOURCES -->
   <div>
     <div class="sec-head reveal reveal-delay-1">
       <h2 class="sec-title">Ressources</h2>
-      <span class="sec-count" id="secCount">5 résultats</span>
+      <span class="sec-count" id="secCount">6 résultats</span>
     </div>
 
     <div class="resources" id="resourceList">
@@ -569,6 +570,51 @@
         </div>
       </a>
 
+      <!-- ══ CARD 6 : Lab OSPF ══ -->
+      <a class="res-card lab-card resource-item" href="OSPF.pkt" download
+         data-kw="ospf routage dynamique area aire lsa voisinage neighbor routeur router cisco ios convergence packet tracer inter-réseau">
+        <div class="ft">
+          <img src="OSPF.png" alt="Routage Dynamique OSPF"/>
+          <div class="ft-overlay"></div>
+          <span class="ft-badge lab">⬡ LAB .PKT</span>
+          <div class="ft-center">
+            <div class="ring orange">
+              <svg width="22" height="22" fill="none" stroke="#f97316" stroke-width="2" viewBox="0 0 24 24">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7,10 12,15 17,10"/><line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+            </div>
+          </div>
+        </div>
+        <div class="fi">
+          <div class="fi-kicker">Lab Packet Tracer · Décembre 2026</div>
+          <h3 class="fi-title">Routage Dynamique<br>OSPF</h3>
+          <p class="fi-desc">
+            Configuration du protocole de routage dynamique OSPF sur routeurs Cisco.
+            Découverte des voisins, échange des LSA, calcul des meilleures routes
+            et vérification de la table de routage (<em>show ip route ospf</em>).
+          </p>
+          <div class="fi-tags">
+            <span class="fi-tag">OSPF</span><span class="fi-tag">Routage dynamique</span>
+            <span class="fi-tag">Cisco IOS</span><span class="fi-tag">Packet Tracer</span><span class="fi-tag">Intermédiaire</span>
+          </div>
+          <div class="fi-meta">
+            <div class="fi-meta-i">
+              <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>Packet Tracer
+            </div>
+            <div class="fi-meta-i">
+              <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>Intermédiaire
+            </div>
+            <div class="fi-meta-i">
+              <svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>Sedagbe
+            </div>
+          </div>
+          <span class="btn btn-orange">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7,10 12,15 17,10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Télécharger le .pkt
+          </span>
+        </div>
+      </a>
+
     </div><!-- /resources -->
     <div class="no-res" id="noRes"><p>Aucun résultat pour cette recherche.</p></div>
   </div>
@@ -590,9 +636,9 @@
       <div class="ci reveal reveal-delay-2">
         <div class="ci-n">02</div>
         <div class="ci-icon"><svg width="17" height="17" fill="none" stroke="#888" stroke-width="1.8" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
-        <div class="ci-title">OSPF — Routage Dynamique</div>
-        <div class="ci-desc">Protocole OSPF, areas, LSA et convergence sur IOS Cisco.</div>
-        <span class="ci-badge">Vidéo + Lab</span>
+        <div class="ci-title">Vidéo OSPF — Routage Dynamique</div>
+        <div class="ci-desc">Explication détaillée d'OSPF, areas, LSA et convergence sur IOS Cisco.</div>
+        <span class="ci-badge">Vidéo</span>
       </div>
       <div class="ci reveal reveal-delay-3">
         <div class="ci-n">03</div>
@@ -629,7 +675,7 @@
   <div class="prog-section reveal">
     <div class="prog-left">
       <div class="prog-label">Progression CCNA</div>
-      <div class="prog-val">42<small>%</small></div>
+      <div class="prog-val">50<small>%</small></div>
     </div>
     <div class="prog-right">
       <div class="prog-bar"><div class="prog-fill" id="progFill"></div></div>
@@ -639,8 +685,8 @@
         <span class="p-step done">DHCP</span>
         <span class="p-step done">DNS</span>
         <span class="p-step done">Serveur Web</span>
+        <span class="p-step done">OSPF</span>
         <span class="p-step">VLAN</span>
-        <span class="p-step">OSPF</span>
         <span class="p-step">ACL</span>
         <span class="p-step">NAT</span>
         <span class="p-step">STP</span>
@@ -696,7 +742,7 @@ document.querySelectorAll('.reveal').forEach(r=>io.observe(r));
 /* ── PROGRESS ── */
 const progFill=document.getElementById('progFill');
 const progIO=new IntersectionObserver(entries=>{
-  entries.forEach(e=>{ if(e.isIntersecting){progFill.style.width='42%';progIO.unobserve(e.target);} });
+  entries.forEach(e=>{ if(e.isIntersecting){progFill.style.width='50%';progIO.unobserve(e.target);} });
 },{threshold:.3});
 progIO.observe(progFill);
 
